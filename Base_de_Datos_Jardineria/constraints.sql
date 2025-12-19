@@ -1,0 +1,3 @@
+-- constraints.sql - Constraints y foreign keys
+-- Nota: En SQLite, las claves foráneas deben definirse en CREATE TABLE.
+-- Las restricciones ya están incluidas en schema.sql.
